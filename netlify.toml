@@ -1,5 +1,5 @@
 [build]
-  command = "pnpm build:static"
+  command = "npx --yes pnpm@10.18.0 install --frozen-lockfile && npx --yes pnpm@10.18.0 run build:static"
   publish = "dist/public"
 
 [build.environment]
