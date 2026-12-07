@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+  <title id="title">한우6공장 로고</title>
+  <desc id="desc">한우 소 머리와 스테이크 단면을 조합한 한우6공장 정육점 로고</desc>
+  <defs>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e05a58"/>
+      <stop offset="1" stop-color="#b92f37"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(12 12)">
+    <circle cx="78" cy="78" r="65" fill="#302e2e" stroke="#d7b9a5" stroke-width="3"/>
+    <path d="M42 58 C29 41 17 40 8 46 C20 63 34 69 48 67" fill="#d7b9a5" stroke="#302e2e" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M114 58 C127 41 139 40 148 46 C136 63 122 69 108 67" fill="#d7b9a5" stroke="#302e2e" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M46 55 C48 35 63 24 78 24 C93 24 108 35 110 55 L107 101 C102 121 91 132 78 134 C65 132 54 121 49 101 Z" fill="#f0d7bd" stroke="#302e2e" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M58 87 C62 78 69 75 78 75 C87 75 94 78 98 87 C95 108 88 116 78 117 C68 116 61 108 58 87Z" fill="#b9625d"/>
+    <circle cx="65" cy="67" r="5" fill="#302e2e"/><circle cx="91" cy="67" r="5" fill="#302e2e"/>
+    <circle cx="66.5" cy="65.5" r="1.5" fill="#fff"/><circle cx="92.5" cy="65.5" r="1.5" fill="#fff"/>
+    <path d="M69 91 Q78 98 87 91" fill="none" stroke="#302e2e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M58 85 Q52 92 58 98 M98 85 Q104 92 98 98" fill="none" stroke="#f7dcca" stroke-width="3" stroke-linecap="round"/>
+    <path d="M126 123 L164 85" stroke="#d7b9a5" stroke-width="8" stroke-linecap="round"/>
+    <path d="M153 74 L174 95" stroke="url(#red)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M157 70 L177 90" stroke="#f5dcc5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(190 44)">
+    <text x="0" y="55" fill="#f5e9dd" font-family="Noto Sans KR, sans-serif" font-size="58" font-weight="900" letter-spacing="-5">한우<tspan fill="#df5552">6</tspan>공장</text>
+    <rect x="3" y="74" width="300" height="2" fill="#b92f37"/>
+    <text x="4" y="101" fill="#cbb9ae" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">DIRECT BUTCHERY · HANWOO 6 FACTORY</text>
+    <text x="4" y="128" fill="#a7958b" font-family="Noto Sans KR, sans-serif" font-size="13" font-weight="500" letter-spacing="1">원하는 부위를, 제대로 고르는 한우</text>
+  </g>
+</svg>
